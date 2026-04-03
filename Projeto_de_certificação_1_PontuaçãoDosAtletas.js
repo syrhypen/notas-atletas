@@ -1,3 +1,4 @@
+// Aluno: Lucas Gabriel da Silva Cruz
 let atletas = [
  {
    nome: "Cesar Abascal",
